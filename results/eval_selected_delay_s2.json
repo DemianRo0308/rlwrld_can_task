@@ -1,0 +1,826 @@
+{
+ "name": "selected_delay_s2",
+ "ckpt": "trained_models/bc_rnn_selected/20261214001436/models/model_epoch_400.pth",
+ "delay": 1,
+ "init_action": [
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  -1.0
+ ],
+ "horizon": 400,
+ "seed_base": 2000,
+ "n": 100,
+ "success": 69,
+ "outcomes": {
+  "success": 69,
+  "no_grasp": 22,
+  "dropped": 6,
+  "timeout_holding": 3
+ },
+ "episodes": [
+  {
+   "success": true,
+   "steps": 198,
+   "first_grasp": 87,
+   "close_cmds": 15,
+   "outcome": "success",
+   "episode": 0
+  },
+  {
+   "success": false,
+   "steps": 400,
+   "first_grasp": -1,
+   "close_cmds": 48,
+   "outcome": "no_grasp",
+   "episode": 1
+  },
+  {
+   "success": false,
+   "steps": 400,
+   "first_grasp": -1,
+   "close_cmds": 52,
+   "outcome": "no_grasp",
+   "episode": 2
+  },
+  {
+   "success": false,
+   "steps": 400,
+   "first_grasp": 346,
+   "close_cmds": 47,
+   "outcome": "timeout_holding",
+   "episode": 3
+  },
+  {
+   "success": false,
+   "steps": 400,
+   "first_grasp": -1,
+   "close_cmds": 12,
+   "outcome": "no_grasp",
+   "episode": 4
+  },
+  {
+   "success": true,
+   "steps": 200,
+   "first_grasp": 109,
+   "close_cmds": 11,
+   "outcome": "success",
+   "episode": 5
+  },
+  {
+   "success": false,
+   "steps": 400,
+   "first_grasp": -1,
+   "close_cmds": 28,
+   "outcome": "no_grasp",
+   "episode": 6
+  },
+  {
+   "success": true,
+   "steps": 158,
+   "first_grasp": 78,
+   "close_cmds": 7,
+   "outcome": "success",
+   "episode": 7
+  },
+  {
+   "success": true,
+   "steps": 192,
+   "first_grasp": 108,
+   "close_cmds": 11,
+   "outcome": "success",
+   "episode": 8
+  },
+  {
+   "success": true,
+   "steps": 165,
+   "first_grasp": 100,
+   "close_cmds": 15,
+   "outcome": "success",
+   "episode": 9
+  },
+  {
+   "success": true,
+   "steps": 362,
+   "first_grasp": 226,
+   "close_cmds": 28,
+   "outcome": "success",
+   "episode": 10
+  },
+  {
+   "success": false,
+   "steps": 400,
+   "first_grasp": 294,
+   "close_cmds": 50,
+   "outcome": "timeout_holding",
+   "episode": 11
+  },
+  {
+   "success": true,
+   "steps": 326,
+   "first_grasp": 173,
+   "close_cmds": 21,
+   "outcome": "success",
+   "episode": 12
+  },
+  {
+   "success": false,
+   "steps": 400,
+   "first_grasp": -1,
+   "close_cmds": 52,
+   "outcome": "no_grasp",
+   "episode": 13
+  },
+  {
+   "success": true,
+   "steps": 237,
+   "first_grasp": 116,
+   "close_cmds": 14,
+   "outcome": "success",
+   "episode": 14
+  },
+  {
+   "success": false,
+   "steps": 400,
+   "first_grasp": 294,
+   "close_cmds": 44,
+   "outcome": "dropped",
+   "episode": 15
+  },
+  {
+   "success": false,
+   "steps": 400,
+   "first_grasp": -1,
+   "close_cmds": 4,
+   "outcome": "no_grasp",
+   "episode": 16
+  },
+  {
+   "success": false,
+   "steps": 400,
+   "first_grasp": -1,
+   "close_cmds": 11,
+   "outcome": "no_grasp",
+   "episode": 17
+  },
+  {
+   "success": true,
+   "steps": 212,
+   "first_grasp": 92,
+   "close_cmds": 15,
+   "outcome": "success",
+   "episode": 18
+  },
+  {
+   "success": true,
+   "steps": 162,
+   "first_grasp": 81,
+   "close_cmds": 12,
+   "outcome": "success",
+   "episode": 19
+  },
+  {
+   "success": true,
+   "steps": 171,
+   "first_grasp": 89,
+   "close_cmds": 8,
+   "outcome": "success",
+   "episode": 20
+  },
+  {
+   "success": true,
+   "steps": 168,
+   "first_grasp": 95,
+   "close_cmds": 14,
+   "outcome": "success",
+   "episode": 21
+  },
+  {
+   "success": true,
+   "steps": 148,
+   "first_grasp": 74,
+   "close_cmds": 7,
+   "outcome": "success",
+   "episode": 22
+  },
+  {
+   "success": true,
+   "steps": 190,
+   "first_grasp": 69,
+   "close_cmds": 11,
+   "outcome": "success",
+   "episode": 23
+  },
+  {
+   "success": true,
+   "steps": 152,
+   "first_grasp": 74,
+   "close_cmds": 8,
+   "outcome": "success",
+   "episode": 24
+  },
+  {
+   "success": true,
+   "steps": 181,
+   "first_grasp": 76,
+   "close_cmds": 16,
+   "outcome": "success",
+   "episode": 25
+  },
+  {
+   "success": true,
+   "steps": 175,
+   "first_grasp": 82,
+   "close_cmds": 13,
+   "outcome": "success",
+   "episode": 26
+  },
+  {
+   "success": false,
+   "steps": 400,
+   "first_grasp": -1,
+   "close_cmds": 43,
+   "outcome": "no_grasp",
+   "episode": 27
+  },
+  {
+   "success": false,
+   "steps": 400,
+   "first_grasp": -1,
+   "close_cmds": 26,
+   "outcome": "no_grasp",
+   "episode": 28
+  },
+  {
+   "success": true,
+   "steps": 200,
+   "first_grasp": 88,
+   "close_cmds": 14,
+   "outcome": "success",
+   "episode": 29
+  },
+  {
+   "success": false,
+   "steps": 400,
+   "first_grasp": -1,
+   "close_cmds": 37,
+   "outcome": "no_grasp",
+   "episode": 30
+  },
+  {
+   "success": true,
+   "steps": 151,
+   "first_grasp": 69,
+   "close_cmds": 6,
+   "outcome": "success",
+   "episode": 31
+  },
+  {
+   "success": true,
+   "steps": 184,
+   "first_grasp": 109,
+   "close_cmds": 10,
+   "outcome": "success",
+   "episode": 32
+  },
+  {
+   "success": true,
+   "steps": 171,
+   "first_grasp": 77,
+   "close_cmds": 8,
+   "outcome": "success",
+   "episode": 33
+  },
+  {
+   "success": true,
+   "steps": 188,
+   "first_grasp": 99,
+   "close_cmds": 12,
+   "outcome": "success",
+   "episode": 34
+  },
+  {
+   "success": true,
+   "steps": 162,
+   "first_grasp": 89,
+   "close_cmds": 11,
+   "outcome": "success",
+   "episode": 35
+  },
+  {
+   "success": false,
+   "steps": 400,
+   "first_grasp": 69,
+   "close_cmds": 18,
+   "outcome": "dropped",
+   "episode": 36
+  },
+  {
+   "success": true,
+   "steps": 145,
+   "first_grasp": 67,
+   "close_cmds": 6,
+   "outcome": "success",
+   "episode": 37
+  },
+  {
+   "success": false,
+   "steps": 400,
+   "first_grasp": 72,
+   "close_cmds": 29,
+   "outcome": "dropped",
+   "episode": 38
+  },
+  {
+   "success": false,
+   "steps": 400,
+   "first_grasp": 74,
+   "close_cmds": 29,
+   "outcome": "dropped",
+   "episode": 39
+  },
+  {
+   "success": true,
+   "steps": 183,
+   "first_grasp": 96,
+   "close_cmds": 10,
+   "outcome": "success",
+   "episode": 40
+  },
+  {
+   "success": true,
+   "steps": 159,
+   "first_grasp": 70,
+   "close_cmds": 12,
+   "outcome": "success",
+   "episode": 41
+  },
+  {
+   "success": true,
+   "steps": 150,
+   "first_grasp": 74,
+   "close_cmds": 12,
+   "outcome": "success",
+   "episode": 42
+  },
+  {
+   "success": true,
+   "steps": 139,
+   "first_grasp": 75,
+   "close_cmds": 8,
+   "outcome": "success",
+   "episode": 43
+  },
+  {
+   "success": false,
+   "steps": 400,
+   "first_grasp": -1,
+   "close_cmds": 22,
+   "outcome": "no_grasp",
+   "episode": 44
+  },
+  {
+   "success": true,
+   "steps": 300,
+   "first_grasp": 185,
+   "close_cmds": 24,
+   "outcome": "success",
+   "episode": 45
+  },
+  {
+   "success": false,
+   "steps": 400,
+   "first_grasp": 95,
+   "close_cmds": 40,
+   "outcome": "dropped",
+   "episode": 46
+  },
+  {
+   "success": true,
+   "steps": 224,
+   "first_grasp": 148,
+   "close_cmds": 18,
+   "outcome": "success",
+   "episode": 47
+  },
+  {
+   "success": true,
+   "steps": 168,
+   "first_grasp": 80,
+   "close_cmds": 6,
+   "outcome": "success",
+   "episode": 48
+  },
+  {
+   "success": true,
+   "steps": 244,
+   "first_grasp": 105,
+   "close_cmds": 28,
+   "outcome": "success",
+   "episode": 49
+  },
+  {
+   "success": true,
+   "steps": 143,
+   "first_grasp": 81,
+   "close_cmds": 9,
+   "outcome": "success",
+   "episode": 50
+  },
+  {
+   "success": true,
+   "steps": 167,
+   "first_grasp": 85,
+   "close_cmds": 13,
+   "outcome": "success",
+   "episode": 51
+  },
+  {
+   "success": true,
+   "steps": 154,
+   "first_grasp": 70,
+   "close_cmds": 10,
+   "outcome": "success",
+   "episode": 52
+  },
+  {
+   "success": true,
+   "steps": 160,
+   "first_grasp": 70,
+   "close_cmds": 13,
+   "outcome": "success",
+   "episode": 53
+  },
+  {
+   "success": true,
+   "steps": 292,
+   "first_grasp": 84,
+   "close_cmds": 36,
+   "outcome": "success",
+   "episode": 54
+  },
+  {
+   "success": true,
+   "steps": 116,
+   "first_grasp": 59,
+   "close_cmds": 3,
+   "outcome": "success",
+   "episode": 55
+  },
+  {
+   "success": true,
+   "steps": 161,
+   "first_grasp": 82,
+   "close_cmds": 9,
+   "outcome": "success",
+   "episode": 56
+  },
+  {
+   "success": false,
+   "steps": 400,
+   "first_grasp": -1,
+   "close_cmds": 57,
+   "outcome": "no_grasp",
+   "episode": 57
+  },
+  {
+   "success": false,
+   "steps": 400,
+   "first_grasp": -1,
+   "close_cmds": 8,
+   "outcome": "no_grasp",
+   "episode": 58
+  },
+  {
+   "success": false,
+   "steps": 400,
+   "first_grasp": -1,
+   "close_cmds": 34,
+   "outcome": "no_grasp",
+   "episode": 59
+  },
+  {
+   "success": true,
+   "steps": 190,
+   "first_grasp": 101,
+   "close_cmds": 10,
+   "outcome": "success",
+   "episode": 60
+  },
+  {
+   "success": true,
+   "steps": 209,
+   "first_grasp": 103,
+   "close_cmds": 19,
+   "outcome": "success",
+   "episode": 61
+  },
+  {
+   "success": true,
+   "steps": 190,
+   "first_grasp": 81,
+   "close_cmds": 13,
+   "outcome": "success",
+   "episode": 62
+  },
+  {
+   "success": true,
+   "steps": 149,
+   "first_grasp": 69,
+   "close_cmds": 6,
+   "outcome": "success",
+   "episode": 63
+  },
+  {
+   "success": true,
+   "steps": 141,
+   "first_grasp": 72,
+   "close_cmds": 7,
+   "outcome": "success",
+   "episode": 64
+  },
+  {
+   "success": true,
+   "steps": 161,
+   "first_grasp": 68,
+   "close_cmds": 13,
+   "outcome": "success",
+   "episode": 65
+  },
+  {
+   "success": true,
+   "steps": 147,
+   "first_grasp": 87,
+   "close_cmds": 5,
+   "outcome": "success",
+   "episode": 66
+  },
+  {
+   "success": true,
+   "steps": 133,
+   "first_grasp": 67,
+   "close_cmds": 7,
+   "outcome": "success",
+   "episode": 67
+  },
+  {
+   "success": true,
+   "steps": 160,
+   "first_grasp": 81,
+   "close_cmds": 9,
+   "outcome": "success",
+   "episode": 68
+  },
+  {
+   "success": true,
+   "steps": 165,
+   "first_grasp": 87,
+   "close_cmds": 7,
+   "outcome": "success",
+   "episode": 69
+  },
+  {
+   "success": false,
+   "steps": 400,
+   "first_grasp": -1,
+   "close_cmds": 13,
+   "outcome": "no_grasp",
+   "episode": 70
+  },
+  {
+   "success": true,
+   "steps": 135,
+   "first_grasp": 66,
+   "close_cmds": 10,
+   "outcome": "success",
+   "episode": 71
+  },
+  {
+   "success": true,
+   "steps": 342,
+   "first_grasp": 233,
+   "close_cmds": 27,
+   "outcome": "success",
+   "episode": 72
+  },
+  {
+   "success": true,
+   "steps": 195,
+   "first_grasp": 79,
+   "close_cmds": 9,
+   "outcome": "success",
+   "episode": 73
+  },
+  {
+   "success": true,
+   "steps": 154,
+   "first_grasp": 68,
+   "close_cmds": 6,
+   "outcome": "success",
+   "episode": 74
+  },
+  {
+   "success": false,
+   "steps": 400,
+   "first_grasp": -1,
+   "close_cmds": 9,
+   "outcome": "no_grasp",
+   "episode": 75
+  },
+  {
+   "success": false,
+   "steps": 400,
+   "first_grasp": -1,
+   "close_cmds": 13,
+   "outcome": "no_grasp",
+   "episode": 76
+  },
+  {
+   "success": false,
+   "steps": 400,
+   "first_grasp": 174,
+   "close_cmds": 11,
+   "outcome": "timeout_holding",
+   "episode": 77
+  },
+  {
+   "success": false,
+   "steps": 400,
+   "first_grasp": -1,
+   "close_cmds": 38,
+   "outcome": "no_grasp",
+   "episode": 78
+  },
+  {
+   "success": false,
+   "steps": 400,
+   "first_grasp": -1,
+   "close_cmds": 15,
+   "outcome": "no_grasp",
+   "episode": 79
+  },
+  {
+   "success": false,
+   "steps": 400,
+   "first_grasp": -1,
+   "close_cmds": 7,
+   "outcome": "no_grasp",
+   "episode": 80
+  },
+  {
+   "success": true,
+   "steps": 170,
+   "first_grasp": 77,
+   "close_cmds": 9,
+   "outcome": "success",
+   "episode": 81
+  },
+  {
+   "success": true,
+   "steps": 160,
+   "first_grasp": 91,
+   "close_cmds": 6,
+   "outcome": "success",
+   "episode": 82
+  },
+  {
+   "success": true,
+   "steps": 173,
+   "first_grasp": 85,
+   "close_cmds": 13,
+   "outcome": "success",
+   "episode": 83
+  },
+  {
+   "success": false,
+   "steps": 400,
+   "first_grasp": -1,
+   "close_cmds": 61,
+   "outcome": "no_grasp",
+   "episode": 84
+  },
+  {
+   "success": true,
+   "steps": 162,
+   "first_grasp": 76,
+   "close_cmds": 9,
+   "outcome": "success",
+   "episode": 85
+  },
+  {
+   "success": true,
+   "steps": 213,
+   "first_grasp": 83,
+   "close_cmds": 15,
+   "outcome": "success",
+   "episode": 86
+  },
+  {
+   "success": true,
+   "steps": 163,
+   "first_grasp": 93,
+   "close_cmds": 9,
+   "outcome": "success",
+   "episode": 87
+  },
+  {
+   "success": false,
+   "steps": 400,
+   "first_grasp": -1,
+   "close_cmds": 36,
+   "outcome": "no_grasp",
+   "episode": 88
+  },
+  {
+   "success": true,
+   "steps": 131,
+   "first_grasp": 59,
+   "close_cmds": 9,
+   "outcome": "success",
+   "episode": 89
+  },
+  {
+   "success": true,
+   "steps": 179,
+   "first_grasp": 88,
+   "close_cmds": 10,
+   "outcome": "success",
+   "episode": 90
+  },
+  {
+   "success": true,
+   "steps": 169,
+   "first_grasp": 80,
+   "close_cmds": 10,
+   "outcome": "success",
+   "episode": 91
+  },
+  {
+   "success": true,
+   "steps": 168,
+   "first_grasp": 80,
+   "close_cmds": 9,
+   "outcome": "success",
+   "episode": 92
+  },
+  {
+   "success": true,
+   "steps": 176,
+   "first_grasp": 98,
+   "close_cmds": 12,
+   "outcome": "success",
+   "episode": 93
+  },
+  {
+   "success": true,
+   "steps": 137,
+   "first_grasp": 76,
+   "close_cmds": 3,
+   "outcome": "success",
+   "episode": 94
+  },
+  {
+   "success": true,
+   "steps": 149,
+   "first_grasp": 72,
+   "close_cmds": 10,
+   "outcome": "success",
+   "episode": 95
+  },
+  {
+   "success": false,
+   "steps": 400,
+   "first_grasp": 81,
+   "close_cmds": 41,
+   "outcome": "dropped",
+   "episode": 96
+  },
+  {
+   "success": true,
+   "steps": 343,
+   "first_grasp": 267,
+   "close_cmds": 39,
+   "outcome": "success",
+   "episode": 97
+  },
+  {
+   "success": true,
+   "steps": 147,
+   "first_grasp": 72,
+   "close_cmds": 6,
+   "outcome": "success",
+   "episode": 98
+  },
+  {
+   "success": true,
+   "steps": 182,
+   "first_grasp": 88,
+   "close_cmds": 7,
+   "outcome": "success",
+   "episode": 99
+  }
+ ]
+}

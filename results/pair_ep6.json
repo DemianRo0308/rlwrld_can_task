@@ -1,0 +1,11 @@
+{
+ "ep": 6,
+ "diverge_step": 24,
+ "diverge_time_s": 1.2,
+ "base_first_grasp": 68,
+ "delay_first_grasp": 194,
+ "base_len": 172,
+ "delay_len": 292,
+ "base_close_cmd": 3,
+ "delay_close_cmd": 3
+}

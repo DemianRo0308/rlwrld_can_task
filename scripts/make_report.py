@@ -117,7 +117,7 @@ def build(text):
 
 TEXT = dict(
     sub="robomimic Can, Multi-Human low_dim (300 시연) · BC-RNN (robomimic 0.5.0) · robosuite 1.5.1 · 평가: 같은 초기 상태 100개, 최대 400스텝(20초) "
-        "· 재현 명령, 시드, 버전은 README",
+        "· 코드·재현 명령·시드·버전: <b>github.com/DemianRo0308/rlwrld_can_task</b> (README)",
     s1=[
         "<b>기준: 손끝(eef) 총 이동거리</b> = 인접 스텝 간 손끝 위치 차이의 합. 짧은 순으로 100개(≤ 1.11 m)를 골랐다. "
         "숙련도 라벨과 시연 번호는 선정에 쓰지 않았고, 선정 후 확인용으로만 열었다.",

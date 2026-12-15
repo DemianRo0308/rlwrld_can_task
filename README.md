@@ -22,7 +22,13 @@ robomimic **Can** task, Multi-Human(MH) low_dim 데이터셋(300개 시연)을 �
 
 ```bash
 conda create -n rlwrld python=3.10 -y && conda activate rlwrld
-pip install robosuite==1.5.1 robomimic==0.5.0 torch==2.5.1 torchvision==0.20.1 h5py matplotlib "imageio[ffmpeg]" reportlab
+# robomimic 0.5.0은 PyPI에 없어(최신 0.3.0) GitHub 태그로 설치한다.
+# 의존성 egl_probe는 macOS에서 빌드되지 않아 --no-deps로 설치하고 나머지를 직접 설치한다.
+pip install --no-deps "git+https://github.com/ARISE-Initiative/robomimic.git@v0.5.0"
+pip install robosuite==1.5.1 mujoco==3.3.0 torch==2.5.1 torchvision==0.20.1 \
+    diffusers==0.11.1 huggingface_hub==0.23.4 transformers==4.41.2 \
+    h5py matplotlib "imageio[ffmpeg]" reportlab psutil tqdm termcolor tensorboard tensorboardX
+# mujoco는 3.3.0으로 고정: 최신(3.17)에서는 robosuite 1.5.1의 관절 타입 assert가 실패한다.
 export PYTHONPATH=$PWD/compat    # macOS에는 EGL이 없어 robomimic의 egl_probe 호출을 빈 함수로 대체
 ```
 
